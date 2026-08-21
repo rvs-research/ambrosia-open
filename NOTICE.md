@@ -6,7 +6,7 @@ This project is developed by **R.V.S.**, an independent researcher working witho
 affiliation, laboratory access or funding.
 
 - Contact: **rvs.research@protonmail.com**
-- GitHub: https://github.com/rvs-research
+- Project: https://github.com/rvs-research/ambrosia-open
 
 
 ## Licence

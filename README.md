@@ -11,7 +11,7 @@ publish everything a lab or company would need to try.
 **Everything here is open. No patents are sought on anything in this repo.**
 
 Developed by **R.V.S.** — independent researcher, no institution, no lab, no funding.
-Contact: **rvs.research@protonmail.com**
+Contact: **rvs.research@protonmail.com** · Project: <https://github.com/rvs-research/ambrosia-open>
 
 ---
 

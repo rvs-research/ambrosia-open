@@ -1,5 +1,8 @@
 # Experiments you can actually run without a lab
 
+Part of the Open Amb a 1 project: <https://github.com/rvs-research/ambrosia-open>  
+Contact: rvs.research@protonmail.com
+
 The four target patches in this repo are a prediction. Turning a prediction into something a company
 will act on takes wet-lab data — but far less of it, and far cheaper, than most people assume.
 
